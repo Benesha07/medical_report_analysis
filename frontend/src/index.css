@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb;
+  --color-primary-light: #eff6ff;
+  --color-secondary: #0f172a;
+  --color-bg: #f8fafc;
+  --color-card: #ffffff;
+  --color-border: #e2e8f0;
+  --color-muted: #64748b;
+  --color-status-normal: #16a34a;
+  --color-status-normal-bg: #f0fdf4;
+  --color-status-high: #ea580c;
+  --color-status-high-bg: #fff7ed;
+  --color-status-low: #dc2626;
+  --color-status-low-bg: #fef2f2;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+.dark {
+  --color-primary: #3b82f6;
+  --color-primary-light: #1e293b;
+  --color-secondary: #f1f5f9;
+  --color-bg: #0b1220;
+  --color-card: #111a2e;
+  --color-border: #1e293b;
+  --color-muted: #94a3b8;
+  --color-status-normal-bg: #052e1a;
+  --color-status-high-bg: #3a1d05;
+  --color-status-low-bg: #3a0a0a;
+}
+
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: var(--font-body); background: var(--color-bg); color: var(--color-secondary); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.01em; }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
